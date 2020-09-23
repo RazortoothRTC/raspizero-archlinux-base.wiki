@@ -1,5 +1,3 @@
-# Documentation for Installing Arch Linux ARM on Raspberry Pi Zero W
-
 ## Preparing the SD Card for Installation
 
 
