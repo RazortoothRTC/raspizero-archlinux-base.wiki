@@ -65,7 +65,7 @@
     `umount /mnt/root/`
 
     
-## Installing ArchLinux ARM on Raspberry Pi
+## Wifi Configuration and ArchLinux ARM Install on Raspberry Pi
     
 1. Insert the SD card into the Raspberry Pi and plug into power source.
 2. Login as the default user **alarm** with the password **alarm**
