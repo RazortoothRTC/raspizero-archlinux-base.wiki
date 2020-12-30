@@ -37,5 +37,5 @@ See the above instructions for a general set of steps to create a new SDCard fro
 
 ## Set up Wifi
 
-Instructions for the wifi set up are on the wiki: https://github.com/RazortoothRTC/raspizero-archlinux-base/wiki/ArchLinux-ARM-Raspi0-W-Wireless-Set-up-Guide
+Instructions for the wifi set up are on the wiki: https://github.com/RazortoothRTC/raspizero-archlinux-base/wiki/ArchLinux-ARM-Raspi0-W-Wireless-Set-up-Guide#wifi-configuration-and-archlinux-arm-install-on-raspberry-pi
 
