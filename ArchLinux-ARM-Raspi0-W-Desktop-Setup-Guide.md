@@ -13,6 +13,7 @@ Getting a new respi zero set up can be tricky.  It is recommended to have a few 
 - a USB Ethernet Network Dongle (for initial setup)
 - a Mini HDMI to HDMI cable (for any debugging of the set up)
 - a USB Keyboard
+- a USB Micro to USB A (female)
 
 ## Making an SDCard
 
