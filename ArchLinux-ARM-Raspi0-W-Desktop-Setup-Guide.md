@@ -39,3 +39,8 @@ See the above instructions for a general set of steps to create a new SDCard fro
 
 Instructions for the wifi set up are on the wiki: https://github.com/RazortoothRTC/raspizero-archlinux-base/wiki/ArchLinux-ARM-Raspi0-W-Wireless-Set-up-Guide#wifi-configuration-and-archlinux-arm-install-on-raspberry-pi
 
+Do to some complexity in wireless network in Linux, this may require "geek squad".  Post issues to our issue tracker, or pop your head in on the raspi forums for help.  When in doubt, the smartest community is the Arch Linux community, and they likely have already documented the steps.  
+
+### Troubleshooting
+
+- wlan0: Failed to initiate sched scan : You won't be able to proceed if you see this error.  This is likely a bad network configuration, and you should try to see if you've made a typo in the network info.  It's possible you have an N wireless network that won't work, but the Wifi A/B or G network will work ok.
