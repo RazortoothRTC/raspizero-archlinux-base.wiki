@@ -6,6 +6,36 @@ Getting a new respi zero set up can be tricky.  It is recommended to have a few 
 
 - https://archlinuxarm.org/platforms/armv6/raspberry-pi#installation
 
+## Hardware
+
+- a 16GB sdcard (minimum ... it's hard to actually find a small card these days)
+- a USB 2 or 3 Hub with power and a micro-usb input
+- a USB Ethernet Network Dongle (for initial setup)
+- a Mini HDMI to HDMI cable (for any debugging of the set up)
+- a USB Keyboard
+
 ## Making an SDCard
 
 See the above instructions for a general set of steps to create a new SDCard from scratch.  If you have been given an SDCard image already, follow these steps to create an sdcard.
+
+- Download the SDCard image to a linux system
+- Insert a 16gb (or larger) sdcard into the USB slot
+- Figure out the device mapping to the USB drive: dmesg | grep dev .  Your USB device should map to /dev/sda, sdb, or sdc.  If you see an error message you may have a problem with your usb/sdcard reader.  Note the path, and use it in the next command below
+- sudo dd if=myalarmpi.img of=/dev/sdX bs=4M status=progress
+- The above command will take some time.  Let it complete.  Incorrect input of the path can result in damage to your system.
+
+## Boot up your Raspi-0
+
+- Put the SDCard into your raspi-0
+- Attach the hub to the raspi-0
+- plugin hardware into the USB Hub: USB Ethernet Network dongle, keyboard, etc
+- Connect the USB hub to the microusb port
+- Plug an additional USB micro to any USB for power
+- Once power is applied, you should note green LEDs lit on the Raspi-0
+- Boot up should take about 1min to 1.5 min.  Verify the boot process in one of two ways: watch it on the HDMI monitor, or check your router to find a device called "alarmpi"
+- You should definitely use your network router to find your network address.  Write down the IP address
+
+## Set up Wifi
+
+Instructions for the wifi set up are on the wiki: 
+
