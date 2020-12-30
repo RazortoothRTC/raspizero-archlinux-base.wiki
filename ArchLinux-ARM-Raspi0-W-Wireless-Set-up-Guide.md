@@ -82,13 +82,14 @@
    - Create a file for your network
       
       `nano home_network`
-    - Add wpa network information to the file in the following format with your network details:
+    - METHOD A: Add wpa network information to the file in the following format with your network details:
       ```bash
       network={
         ssid=”networkname”
         psk=”password” 
         }
         ```
+    - Better Method B: wpa_passphrase myssid "my password" | tee home_network
     - Run the wpa supplicant daemon:
       
       `wpa_supplicant -i wlan0 -c /etc/wpa_supplicant/home_network &`
