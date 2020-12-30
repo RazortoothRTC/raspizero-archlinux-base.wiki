@@ -41,6 +41,13 @@ Instructions for the wifi set up are on the wiki: https://github.com/RazortoothR
 
 Do to some complexity in wireless network in Linux, this may require "geek squad".  Post issues to our issue tracker, or pop your head in on the raspi forums for help.  When in doubt, the smartest community is the Arch Linux community, and they likely have already documented the steps.  
 
-### Troubleshooting
+### Troubleshooting Wifi
 
 - wlan0: Failed to initiate sched scan : You won't be able to proceed if you see this error.  This is likely a bad network configuration, and you should try to see if you've made a typo in the network info.  It's possible you have an N wireless network that won't work, but the Wifi A/B or G network will work ok.
+- There are probably a few hundred other problems one can encounter.  The major problems are almost always *user* error.  Wrong password.  Wrong SSID, etc.
+
+## Boot to a GUI / Window Manager
+
+- After getting to a login, type: startx
+- If you need to set up the automatic boot into the GUI, take a look at how in various window manager set up guides on the archlinux.org website.  This won't be documented here because there is so much user preference in how to set this up that it isn't worth the time.
+- NOTE: The GUI based Raspibian is almost unusable on the Raspi-0 because of the lack of horses under the hood.  It isn't really recommended to use a GUI unless absolutely needed.
